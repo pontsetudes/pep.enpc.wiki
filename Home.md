@@ -8,7 +8,7 @@ Le code peut sembler lourd à première vue, mais il suit une structure logique.
 _config.yml_ contient les infos de PEP, c'est-à-dire adresses, liens, description des compétences et des membres de l'équipe. <br> 
 __includes_ contient les codes des pages, leur structure. Certains codes utilisent les données de _config.yml_.<br>
 
-Certaines fonctionnalités utilisent d'autres fichiers, comme __posts_ pour mettre à jour les actualités ou _img_ qui contiennent respectivement les images (pas toutes) du site. 
+Certaines fonctionnalités utilisent d'autres fichiers, comme __posts_ pour mettre à jour les actualités ou _img_ qui contient les images (pas toutes) du site. 
 
 ## Page d'accueil : 
 
